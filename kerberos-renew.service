@@ -1,0 +1,6 @@
+[Unit]
+Description=Renew Kerberos tickets
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/kinit -R

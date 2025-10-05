@@ -1,0 +1,7 @@
+[Unit]
+Description=Shuffle wallpaper
+
+[Service]
+Type=oneshot
+ExecStart=%h/scripts/hypr-shuffle-wallpaper
+Slice=background-graphical.slice

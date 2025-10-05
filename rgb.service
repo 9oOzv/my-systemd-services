@@ -1,0 +1,11 @@
+[Unit]
+Description=RGB Service
+
+[Service]
+Type=simple
+ExecStart=%h/projects/my-openrgb-config/venv/bin/python %h/projects/my-openrgb-config/rgb.py
+Restart=always
+RestartSec=600
+
+[Install]
+WantedBy=default.target

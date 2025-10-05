@@ -1,0 +1,10 @@
+[Unit]
+Description=Timer to renew Kerberos tickets every 4 hours
+
+[Timer]
+OnBootSec=4h
+OnUnitActiveSec=4h
+Persistent=true
+
+[Install]
+WantedBy=timers.target

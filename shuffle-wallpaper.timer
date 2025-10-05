@@ -1,0 +1,10 @@
+[Unit]
+Description=Timer to shuffle wallpaper
+
+[Timer]
+OnBootSec=1
+OnUnitActiveSec=10m
+Persistent=true
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=typepw daemon
+
+[Service]
+Type=simple
+ExecStart=%h/scripts/typepw daemon
+
+[Install]
+WantedBy=default.target
